@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dhaka Catering Service</title>
+  <meta name="description" content="Delicious food and reliable catering in Dhaka.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Dhaka Catering Service</h1>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Fresh. Flavorful. On time.</h2>
+        <p>We bring authentic Bangladeshi flavors to your events — weddings, corporate gatherings, parties, and more.</p>
+        <a class="btn" href="#contact">Book Now</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h3>About Us</h3>
+        <p>Dhaka Catering Service is a family-run catering business serving the Dhaka area with high-quality ingredients and exceptional service. We tailor menus to your needs and dietary restrictions.</p>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <h3>Sample Menu</h3>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <h4>Chicken Biryani</h4>
+            <p class="price">Tk 350 / plate</p>
+            <p>Fragrant basmati, tender chicken, spices and slow-cooked aroma.</p>
+          </div>
+          <div class="menu-item">
+            <h4>Beef Korma</h4>
+            <p class="price">Tk 400 / plate</p>
+            <p>Rich, creamy curry with premium cuts of beef.</p>
+          </div>
+          <div class="menu-item">
+            <h4>Vegetable Pulao (Veg)</h4>
+            <p class="price">Tk 250 / plate</p>
+            <p>Seasonal vegetables and delicate spices for a light option.</p>
+          </div>
+          <div class="menu-item">
+            <h4>Mixed Grill Platter</h4>
+            <p class="price">Tk 700 (serves 4)</p>
+            <p>Grilled kebabs, tandoori wings, and marinated skewers.</p>
+          </div>
+        </div>
+        <p class="note">Custom menus and pricing available — contact us for a quote.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h3>Gallery</h3>
+        <div class="gallery-grid">
+          <img src="https://via.placeholder.com/400x250?text=Dish+1" alt="Dish 1">
+          <img src="https://via.placeholder.com/400x250?text=Dish+2" alt="Dish 2">
+          <img src="https://via.placeholder.com/400x250?text=Dish+3" alt="Dish 3">
+          <img src="https://via.placeholder.com/400x250?text=Event+Setup" alt="Event setup">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h3>Contact & Booking</h3>
+        <div class="contact-grid">
+          <div>
+            <p><strong>Phone:</strong> +880 1XX-XXXXXXX</p>
+            <p><strong>Email:</strong> info@dhakacatering.example.com</p>
+            <p><strong>Address:</strong> Dhaka, Bangladesh</p>
+            <p><strong>Hours:</strong> Mon–Sun: 9:00–20:00</p>
+
+            <p>Prefer to use your own email client? <a href="mailto:info@dhakacatering.example.com">Send us an email</a>.</p>
+          </div>
+
+          <form id="booking-form" class="booking-form" method="POST" action="#">
+            <!-- Replace the action with a Formspree endpoint or your server URL to enable form submissions -->
+            <label for="name">Your name</label>
+            <input id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" required>
+
+            <label for="message">Event details (date, guests, requirements)</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button class="btn" type="submit">Request Quote</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Dhaka Catering Service — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
